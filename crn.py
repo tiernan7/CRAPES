@@ -165,7 +165,7 @@ def geometry(j,q):
     return j.T@j, a if rank == j.shape[1] else None
 
 
-def geodesic(model, method, p, v, duration, steps=12, h=1e-3):
+def geodesic(model, method, p, v, duration, steps=12, h=1e-3, events=None):
     """Integrate the affine geodesic until duration (full-rank smooth chart only)."""
     def rhs(t,state):
         point, velocity = np.split(state,2)
@@ -174,7 +174,7 @@ def geodesic(model, method, p, v, duration, steps=12, h=1e-3):
         if a is None:
             raise ValueError("Singular observation metric along geodesic")
         return np.r_[velocity,a]
-    solution = solve_ivp(rhs,(0,duration),np.r_[p,v],rtol=1e-6,atol=1e-8)
+    solution = solve_ivp(rhs,(0,duration),np.r_[p,v],rtol=1e-6,atol=1e-8,events=events)
     if not solution.success:
         raise RuntimeError(solution.message)
     return solution

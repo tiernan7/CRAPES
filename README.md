@@ -31,3 +31,7 @@ centrally differences the original first-order sensitivities along the test
 direction (step 1e-4). In the binding case this direction varies both rate
 and structure on a smooth branch. The tests do not claim a classical
 second derivative for sign-changing structure at a ReLU kink.
+
+## Worked notebooks
+
+Start with [the derivative benchmark](examples/derivative_benchmark.ipynb) for timing and accuracy against closed-form first and second derivatives. Then run [the productive TRUST cascade](examples/trust_productive.ipynb) for a geodesic boundary search, an explicit limiting reaction network, and a one-parameter refit. The TRUST example compares synthetic on-target and off-target output trajectories.
