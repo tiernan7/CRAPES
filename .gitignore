@@ -1,0 +1,47 @@
+# Python bytecode and native extensions
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Build and package outputs
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Tests, coverage and analysis caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+.hypothesis/
+
+# Notebooks and editor state
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp
+*~
+
+# macOS metadata, including nested directories and AppleDouble sidecars
+.DS_Store
+._*
+.AppleDouble/

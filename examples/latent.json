@@ -1,0 +1,1 @@
+{"species":["S1","S2","S3","S4","out"],"initial":[1,1,0.1,0.1,0.1],"composition":[[1,0,1,1,0],[0,1,1,0,1],[0,1,1,1,0]],"reactions":[{"reactants":{"S1":1,"S2":1},"products":{"S3":1},"k":0.7},{"reactants":{"S3":1},"products":{"S4":1,"out":1},"k":0.4}],"times":[0,0.25,0.5,1,2],"observe":["out"],"sigma":0.05}
